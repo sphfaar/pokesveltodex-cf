@@ -102,9 +102,9 @@
 		<p class="my-6 text-gray-400">{emptyCopy[region]}</p>
 	{:else}
 		{#each sections as expansion (expansion.id)}
-			{@const logo = expansionLogo(expansion.logoId)}
-			{@const sectionKey = `${region}:${expansion.id}`}
-			{@const shrunk = collapsed.has(sectionKey)}
+			{const logo = $derived(expansionLogo(expansion.logoId))}
+			{const sectionKey = $derived(`${region}:${expansion.id}`)}
+			{const shrunk = $derived(collapsed.has(sectionKey))}
 			<article class={["expansion", shrunk && "is-shrunk"]}>
 				<header class="head">
 					{#if logo}

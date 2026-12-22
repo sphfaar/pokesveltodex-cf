@@ -20,6 +20,7 @@ Thumbs.db
 vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
 
-# wrangler files
+# Cloudflare
 .wrangler
+.cloudflare
 .dev.vars
